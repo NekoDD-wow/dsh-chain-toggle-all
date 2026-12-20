@@ -1,5 +1,11 @@
 <h1 align="center">dsh-chain-toggle-all</h1>
 
+<div align="center">
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+</div>
+
 <p align="center">
   <strong>DSH Web GUI 一键展开/收起全部思维链与工具链</strong><br/>
   会话头部一个按钮：展开全部 Think 链 + 工具链，再点一下全部收起。
@@ -51,4 +57,4 @@ dsh-chain-toggle-all/
 
 ## License
 
-MIT
+MITNC-1.0. See [LICENSE](LICENSE).
